@@ -81,8 +81,9 @@ Captured full-page Desktop (`1440×900`) and Mobile (`390×844`) screenshots sto
 
 ## Demo Credentials & URLs
 
-- **Live Frontend URL**: `https://<your-frontend-deployment-url>` *(to be updated after deployment)*
-- **Live Backend API URL**: `https://<your-backend-deployment-url>/api` *(to be updated after deployment)*
+- **Live Frontend URL**: https://doctor-tracker-frontend-eight-eta.vercel.app
+- **Live Login Page**: https://doctor-tracker-frontend-eight-eta.vercel.app/login
+- **Live Backend API URL**: https://doctor-tracker-backend-eoi9.onrender.com/api
 - **Local Frontend App**: `http://localhost:3000`
 - **Local Login Page**: `http://localhost:3000/login`
 - **Demo Admin Email**: `admin@doctortracker.local`
